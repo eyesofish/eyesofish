@@ -16,6 +16,29 @@ conversation could grow too large to send, and the command meant to shorten it
 could hit the same limit. I helped fix the recovery path so the existing session
 could continue.
 
+## Play something: 凌晨四点 / 4 A.M.
+
+[![An animated cover: a woman at an open fridge at 4 a.m., a white dog in a summer yard, a candlelit dinner with a man in a plaid suit, and two eyes held open by metal clamps.](assets/four-am.svg)](https://eyesofish.github.io/the-vegetarian/)
+
+It's 4 a.m. You're standing barefoot at the fridge. Behind you, your husband asks
+what you're doing.
+
+You had a dream, and you don't want to eat meat anymore. That's all. By spring,
+the whole family will be at the table, trying to change your mind.
+
+What you say decides which of eight endings you reach. One is warm. One comes with
+a dinner invitation you should probably think about. One never ends.
+
+**[Play in the browser →](https://eyesofish.github.io/the-vegetarian/)** About ten
+minutes, in Chinese, nothing to install.
+[Source](https://github.com/eyesofish/the-vegetarian)
+
+你只是做了一个梦，不想再吃肉了。可是全家人都坐在桌边，等着你张嘴。
+
+<sub>A free, unofficial adaptation of the first part of Han Kang's *The Vegetarian*.
+Contains domestic violence, self-harm, and drug dependence, none of it shown
+graphically.</sub>
+
 ## A few projects
 
 [`software_reco`](https://github.com/eyesofish/software_reco) is a software
