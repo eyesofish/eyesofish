@@ -1,5 +1,16 @@
 # Hi, I'm Yang / 俞洋
 
+<a href="https://github.com/eyesofish/ads-agent-post-training-lab/blob/main/REPORT.md">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 540px), (prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 825px)" srcset="assets/steps-narrow-dark.svg">
+    <source media="(max-width: 540px), (min-width: 768px) and (max-width: 825px)" srcset="assets/steps-narrow-light.svg">
+    <source media="(prefers-color-scheme: dark) and (max-width: 660px), (prefers-color-scheme: dark) and (min-width: 768px) and (max-width: 945px)" srcset="assets/steps-medium-dark.svg">
+    <source media="(max-width: 660px), (min-width: 768px) and (max-width: 945px)" srcset="assets/steps-medium-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/steps-wide-dark.svg">
+    <img src="assets/steps-wide-light.svg" alt="A step chart headed “Some training runs made things worse. Those results are still in the report.” It shows task success on a frozen 100-scenario benchmark: base model 20%, SFT v2 63%, the first DPO run down to 30%, DPO v2 74% and selected, online RL 73% after 5 updates and down to 67% after 150. With an evidence verifier the system reaches 100%, a deterministic guard rather than raw model accuracy.">
+  </picture>
+</a>
+
 I'm a CS master's student at UC Davis, graduating in May 2027. I spent summer 2026
 as a software engineering intern at Microsoft in Suzhou.
 
@@ -12,9 +23,14 @@ conversation could grow too large to send, and the command meant to shorten it
 could hit the same limit. I helped fix the recovery path so the existing session
 could continue.
 
-## Play something: 凌晨四点 / 4 A.M.
+## Play something
 
-[![An animated cover: a woman at an open fridge at 4 a.m., a white dog in a summer yard, a candlelit dinner with a man in a plaid suit, and two eyes held open by metal clamps.](assets/four-am.svg)](https://eyesofish.github.io/the-vegetarian/)
+<p>
+  <a href="https://eyesofish.github.io/the-vegetarian/"><img src="assets/four-am.svg" width="47.6%" alt="An animated cover: a woman at an open fridge at 4 a.m., a white dog in a summer yard, a candlelit dinner with a man in a plaid suit, and two eyes held open by metal clamps."></a>
+  <a href="https://eyesofish.github.io/every-step-makes-sense/"><img src="assets/every-step-makes-sense.png" width="51%" alt="The cover of Every Step Makes Sense: the title in dark blue over a row of city buildings with lit windows, and small figures standing along a yellow street."></a>
+</p>
+
+### 凌晨四点 / 4 A.M.
 
 It's 4 a.m. You're standing barefoot at the fridge. Behind you, your husband asks
 what you're doing.
@@ -35,6 +51,20 @@ minutes, in Chinese, nothing to install.
 Contains domestic violence, self-harm, and drug dependence, none of it shown
 graphically.</sub>
 
+### Every Step Makes Sense / 每一步都合理
+
+Your company just built AGI. You have twelve forms to sign, and not one of them
+looks like a bad idea.
+
+There are six endings, each named after a term from AI or programming and then
+taken literally.
+
+**[Play in the browser →](https://eyesofish.github.io/every-step-makes-sense/)** In
+English or Chinese, and you can switch at any point. Nothing to install.
+[Source](https://github.com/eyesofish/every-step-makes-sense)
+
+你的公司刚造出 AGI，有十二份文件等你签字，没有一份看上去像坏主意。
+
 ## A few projects
 
 [`software_reco`](https://github.com/eyesofish/software_reco) is a software
@@ -47,8 +77,9 @@ tool-call limits and can pause for human confirmation.
 [`ads-agent-post-training-lab`](https://github.com/eyesofish/ads-agent-post-training-lab)
 is a small lab for training and testing an agent in a synthetic advertising
 environment. It brings together tool execution, recovery, and experiments with
-LoRA and DPO. Some training runs made things worse; those results are still in the
-report alongside the improvements.
+LoRA and DPO. Some training runs made things worse; those results are still in
+[the report](https://github.com/eyesofish/ads-agent-post-training-lab/blob/main/REPORT.md)
+alongside the improvements.
 
 My [`ResilientDB work`](https://github.com/eyesofish/incubator-resilientdb) adds a
 Raft implementation alongside the existing PBFT path. My work covers leader election,
@@ -88,9 +119,3 @@ in the US or China.
 You can reach me by
 [email](mailto:devilsrocbuddhasgildedimage@gmail.com) or on
 [LinkedIn](https://linkedin.com/in/yy030305).
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eyesofish/eyesofish/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/eyesofish/eyesofish/output/github-contribution-grid-snake.svg">
-  <img alt="A snake eats the squares on my GitHub contribution graph." src="https://raw.githubusercontent.com/eyesofish/eyesofish/output/github-contribution-grid-snake.svg">
-</picture>
