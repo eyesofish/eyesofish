@@ -116,6 +116,7 @@ in the US or China.
 
 也欢迎用中文交流。我在 UC Davis 读 CS 硕士，最近主要做 AI Agent 和后端。
 这里有项目代码，也有一些没跑赢 baseline 的实验。
+2026 年做成的、没做成的、还悬着的，都记在[这一页年报](https://eyesofish.github.io/2026/)里。
 
 You can reach me by
 [email](mailto:devilsrocbuddhasgildedimage@gmail.com) or on
