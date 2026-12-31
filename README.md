@@ -99,10 +99,11 @@ extension for pasting clipboard images into terminal coding tools. It saves the
 image and inserts its file path. There's an installable VSIX in the releases.
 
 My upstream contributions include a
-[merged fix to a FlashQLA example](https://github.com/QwenLM/FlashQLA/pull/37).
-I also have an
-[open PR in Google's ADK for Java](https://github.com/google/adk-java/pull/1448)
-to preserve complete MCP tool results.
+[merged fix to a FlashQLA example](https://github.com/QwenLM/FlashQLA/pull/37)
+and a
+[merged backtest fix in financial-transformer](https://github.com/Daniel-PoChien/financial-transformer/pull/1),
+plus merged documentation fixes in MNN, Amazon Braket, Netflix Atlas, Netflix DGS,
+and Sentry docs.
 [Other pull requests are here.](https://github.com/search?q=author%3Aeyesofish+is%3Apr&type=pullrequests)
 
 ## What's next
